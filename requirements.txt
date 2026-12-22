@@ -1,1 +1,4 @@
-discord.py>=2.4,<3\naiohttp>=3.9\nbeautifulsoup4>=4.12\nfeedparser>=6.0\n
+discord.py>=2.4,<3
+aiohttp>=3.9
+beautifulsoup4>=4.12
+feedparser>=6.0
